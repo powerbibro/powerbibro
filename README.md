@@ -4,7 +4,7 @@ This repository accompanies the YouTube channel https://www.youtube.com/@PowerBI
 
 | Folder | What's inside |
 |---|---|
-| [**Claude**](Claude) | Follow-along files and prompts for every Claude video: demo data, Skills, and the exact prompts |
-| [**Power BI**](Power%20BI) | Datasets and .pbix files from the Power BI videos |
+| [**Claude**](https://github.com/powerbibro/powerbibro/tree/main/Claude) | Follow-along files and prompts for every Claude video: demo data, Skills, and the exact prompts |
+| [**Power BI**](https://github.com/powerbibro/powerbibro/tree/main/Power%20BI) | Datasets and .pbix files from the Power BI videos |
 
 Each video description links straight to its folder.
