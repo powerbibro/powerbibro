@@ -27,7 +27,7 @@ Turn the meeting notes into a 5-slide deck for the team: decisions, actions, the
 ## Chapter 3: Work
 **Skill** (upload `weekly-update-skill.zip` first via Plugins → Add → Upload plugin, then attach the meeting notes in a new chat):
 ```
-Write this week's team update.
+Use my weekly-update skill to write this week's team update.
 ```
 
 **Research** (turn on Research first):

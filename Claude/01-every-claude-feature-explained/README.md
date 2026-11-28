@@ -6,7 +6,7 @@ Free files for the video. Download them and do every demo with me.
 |---|---|---|
 | `coffee-shop-sales-2026.csv` | Chapter 1 (file analysis, Projects), Chapter 2 (Artifact dashboard) | Drag it into a Claude chat, then add it to a Project |
 | `team-meeting-notes.md` | Chapter 1 (Projects), Chapter 2 (slides), Chapter 3 (Skill) | Add it to the Project / attach it to a chat |
-| `weekly-update-skill.zip` | Chapter 3 (Skills) | Upload it in Claude: Plugins → Add → Upload plugin (it accepts skill .zip files). Then ask "Write this week's team update" with the meeting notes |
+| `weekly-update-skill.zip` | Chapter 3 (Skills) | Upload it in Claude: Plugins → Add → Upload plugin (it accepts skill .zip files). Then ask "Use my weekly-update skill to write this week's team update" with the meeting notes |
 | `weekly-update-skill/SKILL.md` | Chapter 3 | The same Skill, readable. See exactly how a Skill is written |
 | [`prompts.md`](prompts.md) | Every demo | Every prompt from the video, ready to copy |
 
