@@ -21,8 +21,8 @@ month,location,category,units,revenue,cost
 2026-05,Riverside,Pastries,1320,5280,2110
 2026-06,Downtown,Coffee,4380,17520,5480
 2026-06,Downtown,Pastries,1760,7040,2820
-2026-06,Riverside,Coffee,4310,17240,5390
-2026-06,Riverside,Pastries,1460,5840,2340
+2026-06,Riverside,Coffee,3950,15800,4938
+2026-06,Riverside,Pastries,1350,5400,2160
 2026-07,Downtown,Coffee,4150,16600,5190
 2026-07,Downtown,Pastries,1650,6600,2640
 2026-07,Riverside,Coffee,4690,18760,5860
@@ -31,10 +31,10 @@ month,location,category,units,revenue,cost
 2026-08,Downtown,Pastries,1600,6400,2560
 2026-08,Riverside,Coffee,4880,19520,6100
 2026-08,Riverside,Pastries,1690,6760,2700
-2026-09,Downtown,Coffee,4490,17960,5610
-2026-09,Downtown,Pastries,1790,7160,2860
-2026-09,Riverside,Coffee,4620,18480,5780
-2026-09,Riverside,Pastries,1580,6320,2530
+2026-09,Downtown,Coffee,4700,18800,5875
+2026-09,Downtown,Pastries,1880,7520,3008
+2026-09,Riverside,Coffee,4300,17200,5375
+2026-09,Riverside,Pastries,1500,6000,2400
 2026-10,Downtown,Coffee,4670,18680,5840
 2026-10,Downtown,Pastries,1860,7440,2980
 2026-10,Riverside,Coffee,4410,17640,5510

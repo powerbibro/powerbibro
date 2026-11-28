@@ -5,7 +5,7 @@ Copy, paste, follow along.
 ## Chapter 1: Foundations
 **File analysis** (attach `coffee-shop-sales-2026.csv`):
 ```
-This is my coffee shop's sales data for 2026. In 5 bullets: what's the biggest trend, which location is winning, and what should I worry about?
+This is my coffee shop's sales data for 2026. In 5 bullets: what's the biggest trend, which location is winning, and what should I worry about? Use exact months and numbers, and double-check every number against the file before you answer.
 ```
 
 **Projects** (create a Project called "Coffee Shop", add the CSV and `team-meeting-notes.md`, then ask inside it):
